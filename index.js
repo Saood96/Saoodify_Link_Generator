@@ -16,7 +16,7 @@ app.get('/api/generate', (req, res) => {
     if (!rawUrl) return res.status(400).json({ success: false, message: "URL is missing" });
 
     // 1. Render Proxy URL add karo
-    let proxiedUrl = "https://saoodify-proxy-server.onrender.com/" + rawUrl;
+    let proxiedUrl = "https://saoodify-link-generator.onrender.com/" + rawUrl;
 
     // 2. Expiry Time (3 Hours = 10800 seconds)
     let expiryTimestamp = Math.floor(Date.now() / 1000) + 10800;
